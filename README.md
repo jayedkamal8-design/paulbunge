@@ -37,8 +37,9 @@ instrument keeps its size instead of being squeezed by the side panels.
 - **KaTeX 0.19** for rendered formulas
 - **Lucide** icons, **Inter Variable** + **Hind Siliguri** fonts (self-hosted via
   `@fontsource`, no external requests at runtime)
-- **Vitest 5** for the engine, simulation, geometry, quiz and server-rendered
-  component tests
+- **Vitest 5** for the engine, simulation, geometry, quiz, reducer, jsdom
+  interaction and server-rendered component tests
+- **Testing Library + jsdom** (dev only) for the interaction tests
 - **ESLint 10** with `eslint-config-next` (includes the React Compiler lint rules)
 
 No backend, no database and no analytics: the whole lab runs in the browser.

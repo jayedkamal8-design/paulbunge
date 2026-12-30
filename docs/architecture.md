@@ -57,7 +57,8 @@ data/
 
 types/index.ts        shared types (Bilingual, PlacedWeight, WeightDef, BalanceState, Calc*, QuizQuestion…)
 
-tests/                vitest suites (engine, simulation, geometry, quiz, server-rendered components)
+tests/                vitest suites (engine, simulation, geometry, quiz, lab reducer,
+                    jsdom interactions, server-rendered components)
 docs/                 this file + testing.md
 SCIENTIFIC_REFERENCE.md  every scientific claim, its source, and the modelling assumptions
 ```
