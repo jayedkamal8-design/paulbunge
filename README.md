@@ -66,12 +66,26 @@ npm run verify     # typecheck + lint + tests + production build
 
 ## Deploying
 
-The app is a standard Next.js project with no special configuration:
+The app is a standard Next.js project with no environment variables and no
+backend. `vercel.json` pins the framework so Vercel always builds it correctly:
 
-- **Vercel** — import the repository; the framework preset is Next.js and no
-  environment variables are needed. `npm run build` is the build command.
-- Any Node host — `npm run build && npm run start` (all pages are statically
-  prerendered at build time).
+```json
+{ "framework": "nextjs", "installCommand": "npm install", "buildCommand": "npm run build" }
+```
+
+- **Vercel** — import the repository. Because `vercel.json` sets
+  `"framework": "nextjs"`, the build uses Next.js's own output (`.next`), not a
+  static folder. This matters if a project was created while the repository was
+  still empty and Vercel remembers a "static site" preset with `public` as the
+  output directory — that combination fails with
+  `STATIC_BUILD_NO_OUT_DIR: No Output Directory named "public" found`. The
+  repository also contains `public/robots.txt`, so the folder exists either
+  way. No environment variables are needed.
+- **Node version** — Next 16 requires Node 20.9 or newer; `package.json`
+  declares `"engines": { "node": ">=20.9.0" }` and Vercel's default (Node 22)
+  satisfies it.
+- **Any Node host** — `npm ci && npm run build && npm run start` (all pages are
+  statically prerendered at build time).
 
 ## Scientific accuracy
 
@@ -98,12 +112,14 @@ Practice & Quiz generator, so no screen can disagree with another.
 
 ```
 app/            routes: lab, learn, weighing, calculator, formulas, practice, help
+public/         static files (robots.txt)
 components/     instrument, panels, the seven page views and the UI primitives
 lib/            engine, simulation, geometry, units, quiz, status, cn
 data/           weights, components, formulas, learn content, quiz bank, UI copy, help text
 types/          shared TypeScript types
 tests/          vitest suites
 docs/           architecture.md, testing.md
+vercel.json     pins the Next.js framework for Vercel deployments
 ```
 
 See [`docs/architecture.md`](./docs/architecture.md) for the data-flow model
