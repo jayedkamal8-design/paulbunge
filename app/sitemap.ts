@@ -12,5 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/formulas`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${siteUrl}/practice`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${siteUrl}/help`, lastModified, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${siteUrl}/about`, lastModified, changeFrequency: "monthly", priority: 0.4 },
   ];
 }
