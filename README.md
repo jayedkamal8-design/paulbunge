@@ -21,6 +21,7 @@ symbols, formulas and numbers.
 | **Formula Library** | `/formulas` | Eight searchable formulas with symbol definitions, units, usage notes, a worked example and copy-to-clipboard. |
 | **Practice & Quiz** | `/practice` | MCQ, component-identification and numeric questions with instant feedback, explanations, score and retry. Numeric questions are generated programmatically from the same engine as the simulator and the calculator, so answers can never contradict the lab. |
 | **Help & Instructions** | `/help` | How to use each section, keyboard shortcuts, the modelling assumptions and links to the scientific references. |
+| **About** | `/about` | Project background, creator profile, open-source license and optional support information. |
 
 The first visit shows a short intro overlay, tooltips explain controls, empty
 and loading states are handled, a destructive reset asks for confirmation
