@@ -16,6 +16,7 @@ const NAV: { href: string; short: UIKey; full: UIKey }[] = [
   { href: "/formulas", short: "nav.formulas.short", full: "nav.formulas" },
   { href: "/practice", short: "nav.practice.short", full: "nav.practice" },
   { href: "/help", short: "nav.help.short", full: "nav.help" },
+  { href: "/about", short: "nav.about.short", full: "nav.about" },
 ];
 
 function BrandMark() {
