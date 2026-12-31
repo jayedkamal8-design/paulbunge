@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, BookOpen, Lightbulb } from "lucide-react";
+import { ArrowRight, BookOpen, Calculator, ClipboardCheck, Lightbulb, Scale, Sigma } from "lucide-react";
 import { useApp } from "@/components/AppProviders";
 import { PageHeader } from "@/components/PageHeader";
 import { Button } from "@/components/ui/Button";
@@ -119,6 +119,60 @@ export function LearnView() {
               </div>
             </section>
           ))}
+
+          <section aria-labelledby="learn-next-steps">
+            <h2 id="learn-next-steps" className="text-lg font-semibold text-ink">
+              {lang === "bn" ? "এবার অনুশীলন করো" : "Continue learning"}
+            </h2>
+            <p className="mt-1 text-sm leading-relaxed text-muted">
+              {lang === "bn"
+                ? "যা শিখলে, সেগুলো ভার্চুয়াল পরীক্ষায় ও সমস্যার সমাধানে কাজে লাগাও।"
+                : "Put what you learned into practice with the simulator and calculation tools."}
+            </p>
+            <div className="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+              {[
+                {
+                  href: "/weighing",
+                  title: t("nav.weighing"),
+                  description: lang === "bn" ? "ধাপে ধাপে ভার্চুয়াল ওজনের পরীক্ষা করো।" : "Try a guided virtual weighing experiment.",
+                  Icon: Scale,
+                },
+                {
+                  href: "/calculator",
+                  title: t("nav.calculator"),
+                  description: lang === "bn" ? "রাইডার ধ্রুবক ও অজানা ভর হিসাব করো।" : "Calculate rider contribution and unknown mass.",
+                  Icon: Calculator,
+                },
+                {
+                  href: "/formulas",
+                  title: t("nav.formulas"),
+                  description: lang === "bn" ? "প্রয়োজনীয় সূত্র ও প্রতীক ঝালিয়ে নাও।" : "Review the key formulas, symbols and units.",
+                  Icon: Sigma,
+                },
+                {
+                  href: "/practice",
+                  title: t("nav.practice"),
+                  description: lang === "bn" ? "এইচএসসি-ধাঁচের প্রশ্নে অনুশীলন করো।" : "Test your understanding with HSC-level questions.",
+                  Icon: ClipboardCheck,
+                },
+              ].map(({ href, title, description, Icon }) => (
+                <Link
+                  key={href}
+                  href={href}
+                  className="group rounded-2xl border border-line bg-surface p-4 shadow-soft transition-colors hover:border-accent/50 hover:bg-surface-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-accent-soft text-accent">
+                    <Icon className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                  <span className="mt-3 flex items-center gap-2 text-sm font-semibold text-ink">
+                    {title}
+                    <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                  </span>
+                  <span className="mt-1 block text-[13px] leading-relaxed text-muted">{description}</span>
+                </Link>
+              ))}
+            </div>
+          </section>
 
           <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-line bg-surface p-5 shadow-soft">
             <p className="flex-1 text-[14px] leading-relaxed text-ink-soft">{t("learn.cta")}</p>
