@@ -11,7 +11,30 @@ import { Onboarding } from "@/components/Onboarding";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://paulbunge.vercel.app");
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  alternates: { canonical: "/" },
+  applicationName: "Paul-Bunge Balance Interactive Chemistry Lab",
+  authors: [{ name: "Paul-Bunge Balance Project" }],
+  creator: "Paul-Bunge Balance Project",
+  publisher: "Paul-Bunge Balance Project",
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    alternateLocale: ["bn_BD"],
+    url: siteUrl,
+    siteName: "Paul-Bunge Balance",
+    title: "Paul-Bunge Balance | Interactive HSC Chemistry Lab",
+    description: "Learn the Paul-Bunge chemical balance with an interactive virtual lab, rider scale, weighing experiments and step-by-step calculations in English and Bangla.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Paul-Bunge Balance | Interactive HSC Chemistry Lab",
+    description: "An interactive Paul-Bunge balance simulator for HSC chemistry students in Bangladesh. Learn in English and Bangla.",
+  },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   title: {
     default: "Paul-Bunge Balance · Interactive HSC Chemistry Simulator",
     template: "%s · Paul-Bunge Balance",
