@@ -52,6 +52,20 @@ export const metadata: Metadata = {
   ],
 };
 
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "Paul-Bunge Balance",
+  applicationCategory: "EducationalApplication",
+  operatingSystem: "Any",
+  description: "A free interactive Paul-Bunge chemical balance simulator for Bangladesh HSC chemistry students, with an English and Bangla virtual lab, guided weighing experiment, calculator, formulas and practice quiz.",
+  isAccessibleForFree: true,
+  inLanguage: ["en", "bn"],
+  educationalUse: "instruction",
+  learningResourceType: ["simulation", "interactive resource", "practice quiz"],
+  url: siteUrl,
+};
+
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
