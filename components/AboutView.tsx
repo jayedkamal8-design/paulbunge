@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowUpRight, Code2, GraduationCap, Palette } from "lucide-react";
+import { ArrowUpRight, Code2, GraduationCap, Heart, Palette } from "lucide-react";
 import { useApp } from "@/components/AppProviders";
 import { PageHeader } from "@/components/PageHeader";
 
@@ -46,21 +46,24 @@ export function AboutView() {
           <div className="flex items-center gap-2 text-accent">
             <Code2 className="h-5 w-5" aria-hidden="true" />
             <span className="text-xs font-semibold uppercase tracking-[0.15em]">
-              {bn ? "নির্মাতার ক্রেডিট" : "Creator credit"}
+              {bn ? "নির্মাতার পরিচিতি" : "Meet the creator"}
             </span>
           </div>
-          <h2 className="mt-4 text-2xl font-semibold tracking-tight text-ink">Jayed Kamal</h2>
+          <h2 className="mt-4 text-2xl font-semibold tracking-tight text-ink">Jayed Kamal Chowdhury</h2>
           <p className="mt-1 text-sm font-medium text-muted">
-            {bn ? "প্রকল্পের ধারণা, ডিজাইন ও নির্মাণ" : "Project concept, design & development"}
+            {bn ? "শিক্ষার্থী, নটর ডেম কলেজ" : "Student at Notre Dame College"}
           </p>
           <p className="mt-4 text-sm leading-7 text-ink-soft">
             {bn
-              ? "আমি একজন শিক্ষার্থী ও গ্রাফিক/ক্রিয়েটিভ ডিজাইনার। শেখার বিষয়গুলোকে সহজ, ব্যবহারযোগ্য ও দৃশ্যত পরিষ্কারভাবে উপস্থাপন করতে ভালোবাসি। এই প্রজেক্টটি সেই আগ্রহের একটি অংশ।"
-              : "I’m a student and graphic/creative designer interested in making learning experiences clear, useful and visually engaging. This project brings that interest into an interactive chemistry resource."}
+              ? "আমি জায়েদ কামাল চৌধুরী, নটর ডেম কলেজের একজন শিক্ষার্থী। ডিজাইন ও প্রযুক্তির প্রতি আগ্রহ থেকে এমন ডিজিটাল অভিজ্ঞতা তৈরি করতে ভালো লাগে, যা শেখাকে আরও সহজ, পরিষ্কার ও আকর্ষণীয় করে। এই প্রজেক্টটি সেই আগ্রহেরই একটি উদ্যোগ।"
+              : "I’m Jayed Kamal Chowdhury, a student at Notre Dame College. I’m interested in design and technology, especially creating digital experiences that make learning clearer, more useful and engaging. This project is one way I bring those interests together."}
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
-            <a href="https://jayed-kamal-portfolio.vercel.app" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 rounded-lg border border-line px-3 py-2 text-sm font-medium text-ink-soft transition-colors hover:bg-surface-2 hover:text-ink">
+            <a href="https://jayedverse.vercel.app" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 rounded-lg border border-line px-3 py-2 text-sm font-medium text-ink-soft transition-colors hover:bg-surface-2 hover:text-ink">
               {bn ? "পোর্টফোলিও" : "Portfolio"} <ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
+            <a href="https://web.facebook.com/jayed.kamal.5" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 rounded-lg border border-line px-3 py-2 text-sm font-medium text-ink-soft transition-colors hover:bg-surface-2 hover:text-ink">
+              Facebook <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
             <a href="https://github.com/jayedkamal8-design/paulbunge" target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 rounded-lg border border-line px-3 py-2 text-sm font-medium text-ink-soft transition-colors hover:bg-surface-2 hover:text-ink">
               GitHub <ArrowUpRight className="h-3.5 w-3.5" />
@@ -71,20 +74,48 @@ export function AboutView() {
 
       <section className="mt-5 rounded-2xl border border-line bg-surface p-6 shadow-soft sm:p-7">
         <div className="flex items-center gap-2 text-accent">
+          <Heart className="h-5 w-5" aria-hidden="true" />
+          <span className="text-xs font-semibold uppercase tracking-[0.15em]">
+            {bn ? "এক কাপ চা দিয়ে সহায়তা করুন" : "Support the project"}
+          </span>
+        </div>
+        <h2 className="mt-3 text-xl font-semibold text-ink">
+          {bn ? "আপনার সহায়তা ভবিষ্যৎ উন্নয়নে কাজে লাগবে।" : "Help keep the project improving."}
+        </h2>
+        <p className="mt-2 text-sm leading-7 text-ink-soft">
+          {bn
+            ? "এই প্রজেক্টটি MIT লাইসেন্সের অধীনে সবার জন্য উন্মুক্ত ও বিনামূল্যে ব্যবহারযোগ্য। চাইলে ভবিষ্যৎ উন্নয়নে সহায়তা হিসেবে ৫০ টাকার এক কাপ চায়ের সমপরিমাণ অবদান রাখতে পারেন। এটি সম্পূর্ণ ঐচ্ছিক—কোড ব্যবহার বা নিজের ওয়েবসাইটে যুক্ত করার জন্য কোনো অর্থ দিতে হবে না।"
+            : "This project is open for everyone to use under the MIT License. If it has been useful, you can optionally support future improvements with a ৳50 cup-of-tea contribution. Support is entirely optional—there is no payment required to use the code or add it to your own website."}
+        </p>
+        <p className="mt-3 text-sm leading-7 text-ink-soft">
+          {bn
+            ? "সহায়তার পদ্ধতি জানতে Facebook-এ যোগাযোগ করুন। ব্যক্তিগত পেমেন্ট নম্বর প্রকাশ্যে দেওয়া হয়নি।"
+            : "For support details, reach out through Facebook. Personal payment details are not published on this page."}
+        </p>
+        <a href="https://web.facebook.com/jayed.kamal.5" target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-90">
+          {bn ? "যোগাযোগ করুন" : "Contact about supporting"} <ArrowUpRight className="h-3.5 w-3.5" />
+        </a>
+      </section>
+
+      <section className="mt-5 rounded-2xl border border-line bg-surface p-6 shadow-soft sm:p-7">
+        <div className="flex items-center gap-2 text-accent">
           <Palette className="h-5 w-5" aria-hidden="true" />
           <span className="text-xs font-semibold uppercase tracking-[0.15em]">
-            {bn ? "ক্রেডিট ও স্বচ্ছতা" : "Credits & transparency"}
+            {bn ? "ওপেন সোর্স ও স্বচ্ছতা" : "Open source & transparency"}
           </span>
         </div>
         <p className="mt-3 text-sm leading-7 text-ink-soft">
           {bn
-            ? "এই ওয়েবসাইটটি একটি স্বতন্ত্র শিক্ষামূলক প্রজেক্ট। পল-বুঙ্গি ব্যালেন্সের নাম ও ঐতিহাসিক পরিচিতি যন্ত্রটির বিষয়বস্তুকে নির্দেশ করে; এটি কোনো সরকারি বা NCTB-অনুমোদিত ওয়েবসাইট নয়।"
-            : "This is an independent educational project. The Paul-Bunge balance name refers to the instrument being studied; this website is not an official government or NCTB publication."}
+            ? "এই ওয়েবসাইটটি একটি স্বতন্ত্র শিক্ষামূলক প্রজেক্ট এবং MIT লাইসেন্সের অধীনে ওপেন সোর্স। আপনি এটি কপি, পরিবর্তন ও নিজের ওয়েবসাইটে প্রকাশ করতে পারবেন—লাইসেন্স ও কপিরাইট নোটিশ সংরক্ষণ করে। এটি কোনো সরকারি বা NCTB-অনুমোদিত ওয়েবসাইট নয়।"
+            : "This is an independent educational project released as open source under the MIT License. You may copy, modify and deploy it on your own website, provided you retain the license and copyright notice. It is not an official government or NCTB publication."}
         </p>
+        <a href="https://github.com/jayedkamal8-design/paulbunge" target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-1.5 rounded-lg border border-line px-3 py-2 text-sm font-medium text-ink-soft transition-colors hover:bg-surface-2 hover:text-ink">
+          {bn ? "সোর্স কোড দেখুন" : "View source code"} <ArrowUpRight className="h-3.5 w-3.5" />
+        </a>
       </section>
 
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-5 text-xs text-muted">
-        <span>© {new Date().getFullYear()} Jayed Kamal</span>
+        <span>© {new Date().getFullYear()} Jayed Kamal Chowdhury</span>
         <Link href="/" className="font-medium text-ink-soft transition-colors hover:text-brand">
           {bn ? "ইন্টারঅ্যাকটিভ ল্যাবে ফিরে যাও" : "Back to the Interactive Lab"}
         </Link>
