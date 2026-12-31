@@ -44,6 +44,24 @@ instrument keeps its size instead of being squeezed by the side panels.
 
 No backend, no database and no analytics: the whole lab runs in the browser.
 
+## Reuse this project
+
+This repository is open source under the **MIT License**. You can use it as the complete Paul-Bunge Balance learning system on your own website, adapt the content and interface, and deploy your own copy. Keep the copyright and license notice in your redistributed copies. The license does not require payment or a donation.
+
+To create your own copy:
+
+1. Fork this repository on GitHub, or clone it:
+
+   ```bash
+   git clone https://github.com/jayedkamal8-design/paulbunge.git
+   cd paulbunge
+   ```
+
+2. Install dependencies and run it locally using the commands below.
+3. Deploy your copy to a Next.js-compatible host such as Vercel.
+
+If you want to support the original creator's future improvements, an optional ৳50 contribution is appreciated. Support is voluntary and is not a condition of using this open-source code. Contact the creator through the links on the website's About page for current support details.
+
 ## Getting started
 
 Requirements: **Node.js 20.9+** (developed on 22) and npm.
@@ -135,4 +153,4 @@ explicit in the learn text, the quiz explanations and the help section.
 
 ## License
 
-Private project — all rights reserved.
+MIT License. See [`LICENSE`](./LICENSE) for the full terms.
