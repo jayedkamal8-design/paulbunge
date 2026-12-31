@@ -17,8 +17,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   alternates: { canonical: "/" },
   applicationName: "Paul-Bunge Balance Interactive Chemistry Lab",
-  authors: [{ name: "Paul-Bunge Balance Project" }],
-  creator: "Paul-Bunge Balance Project",
+  authors: [{ name: "Jayed Kamal" }],
+  creator: "Jayed Kamal",
   publisher: "Paul-Bunge Balance Project",
   openGraph: {
     type: "website",
@@ -56,6 +56,7 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   name: "Paul-Bunge Balance",
+  author: { "@type": "Person", name: "Jayed Kamal", url: "https://jayed-kamal-portfolio.vercel.app" },
   applicationCategory: "EducationalApplication",
   operatingSystem: "Any",
   description: "A free interactive Paul-Bunge chemical balance simulator for Bangladesh HSC chemistry students, with an English and Bangla virtual lab, guided weighing experiment, calculator, formulas and practice quiz.",
